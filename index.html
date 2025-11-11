@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <link rel="stylesheet" type="text/css" href="CSS/normalize.css">
+        <link rel="stylesheet" type="text/css" href="CSS/style.css">
+        <title>My site</title>
+        <meta charset="UTF-8">
+    </head>
+<body>
+    <header>
+        <h1>Main Header = Name of site</h1>
+        <h2>Sub header = Topic of site</h2>
+    </header>
+    <nav>
+        <ul class="container">
+            <li><a href="index.html"> Home      </a></li>
+            <li><a href="info.html"> About      </a></li>
+            <li><a href="gallery.html"> Gallery </a></li>
+            <li><a href="form.html"> Contacts   </a></li>
+            <button id="openModal" class="modal-button"> Вхід </button>
+        </ul>
+        
+    </nav>
+<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. </p>
+<p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. </p>
+<p>It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. </p>
+<p>It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum. </p>
+
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Вхід</h2>
+        <form>
+            <label for="username">Користувач:</label>
+            <input type="text" id="username" name="username" required>
+            
+            <label for="password">Пароль:</label>
+            <input type="password" id="password" name="password" required>
+            
+            <button type="submit">Вхід</button>
+        </form>
+    </div>
+</div>
+
+
+<img src="images/1.jpg" class="right">
+<img src="images/1.jpg" class="right">
+<img src="images/1.jpg" class="right">
+<script src="js/script.js"></script>
+</body>
+<footer>
+    <p>Copyright 2025</p>
+</footer>
